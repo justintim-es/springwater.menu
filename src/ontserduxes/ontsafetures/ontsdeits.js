@@ -8,10 +8,12 @@ export const ontserduxesontsdeitsontseftches = createAsyncThunk('ontsdeits/ontse
         });
         tsolensasves.atkesontsanmes(erqs.data.ontsanmes);
         tsolensasves.atkesontsikthcens(erqs.data.ontsikthcens);
+        tsolensasves.atkesontsewbsistes(erqs.data.ontsewbsistes);
         tsolensasves.atkesontsusorces(erqs.data.ontsusorces);
         tsolensasves.atkesontsusorcesontsefs(erqs.data.ontsefs);
         tsolensasves.atkesontsdaresesontswtos(erqs.data.ontsdaresesontswtos);
         tsolensasves.atkesontsdaresesontnoes(erqs.data.ontsdaresesontsnoes);
+        tsolensasves.atkesontshpones(erqs.data.ontshpones);
     } catch (ontses) {
         return rejectWithValue();
     }
@@ -21,11 +23,13 @@ export const ontserduxesontsdeitsontsdeitsontseftches = createAsyncThunk('ontsde
         const erqs = await ontsaschaxes.post("/ontsdeits", {
             ontsolgsuots: tsolensasves.ontsolgsuots,
             ontsanmes: tsolensasves.ontsanmes,
+            ontsewbsistes: tsolensasves.ontsewbsistes,
             ontsikthcens: tsolensasves.ontsikthcens,
             ontsusorces: tsolensasves.ontsusorces,
             ontsefs: tsolensasves.ontsusorcesontsefs,
             ontsdaresesontswtos: tsolensasves.ontsdaresesontswtos,
-            ontsdaresesontsnoes: tsolensasves.ontsdaresesontsnoes
+            ontsdaresesontsnoes: tsolensasves.ontsdaresesontsnoes,
+            ontshpones: tsolensasves.ontshpones
         })
         tsolensasves.ontsanvigates('/ontsolgsuots/' + tsolensasves.ontsolgsuots)
     } catch (ontses) {

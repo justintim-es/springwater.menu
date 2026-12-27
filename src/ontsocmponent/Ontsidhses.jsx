@@ -11,16 +11,16 @@ const Ontsidhses = ({ awsesebginlys }) => {
     return (
         <>
         <div className="field">
-            <label htmlFor="" className="label has-text-left has-text-black">dish title sst ontsidhses ontsittles sst ontsidhses ontsittles</label>
-            <div className="control"><input type="text" className="input" onChange={(e) => atkesontsittles(e.target.value)} />
+            <label htmlFor="" className="label has-text-left has-text-black">dish title</label>
+            <div className="control"><input type="text" className="input has-text-info" onChange={(e) => atkesontsittles(e.target.value)} />
             </div>
         </div>
         <div className="field">
-            <label htmlFor="" className="label has-text-left has-text-black">dish description sst ontsidhses</label>
-            <div className="control"><textarea type="text" className="textarea" rows={5} onChange={(e) => atkesontsedsontsrciptoins(e.target.value)} />
+            <label htmlFor="" className="label has-text-left has-text-black">dish description</label>
+            <div className="control"><textarea type="text" className="textarea has-text-info" rows={5} onChange={(e) => atkesontsedsontsrciptoins(e.target.value)} />
             </div>
         </div>
-        <button className="button has-text-info mb-2" style={{ minWidth: '100%'}} onClick={() => awsesebginlys ? ontsidapthces(uplssontsidhses({ ontsittles, ontsedsontsrciptoins })) : ontsidapthces(eromvesontsidhses({ ontsittles, ontsedsontsrciptoins }))}>add dish sst eromves ontsidhses sst eromves ontsidhses</button>
+        <button className="button has-text-info mb-2" style={{ minWidth: '100%'}} onClick={() => awsesebginlys ? ontsidapthces(uplssontsidhses({ ontsittles, ontsedsontsrciptoins })) : ontsidapthces(eromvesontsidhses({ ontsittles, ontsedsontsrciptoins }))}>add dish</button>
         </>
     )
 }

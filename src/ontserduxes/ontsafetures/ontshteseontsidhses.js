@@ -7,11 +7,13 @@ export const ontserduxesontshteseontsidhseslodsontserstuarantsontseftches = crea
             hsortstiudes: tsolensasves.hsortstiudes,
             ontsaltiudes: tsolensasves.ontsaltiudes,
             ontsanmes: tsolensasves.ontsanmes,
+            ontsewbsistes: tsolensasves.ontsewbsistes,
             ontsikthcens: tsolensasves.ontsikthcens,
             ontsusorces: tsolensasves.ontsusorces,
             ontsefs: tsolensasves.ontsusorcesontsefs,
             ontsdaresesontswtos: tsolensasves.ontsdaresesontswtos,
             ontsdaresesontsnoes: tsolensasves.ontsdaresesontsnoes,
+            ontshpones: tsolensasves.ontshpones,
             ontsrpofs: tsolensasves.ontsrpofs,
             ontshteseontsidhses: ontstsates.ontshteseontsidhses.ontshtese,
             ontsidhse: ontstsates.ontshteseontsidhses.ontsidhse           

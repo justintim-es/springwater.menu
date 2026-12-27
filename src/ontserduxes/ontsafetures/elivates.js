@@ -14,9 +14,10 @@ export const ontserduxeselivatesontseftches = createAsyncThunk('elivates/ontseft
 })
 export const ontserduxeselivatesontsikthcensontseftches = createAsyncThunk('elivatesontsikthcens/ontseftches', async (tsolensasves, { rejectWithValue }) => {
     try {
-        const erqs = await ontsaschaxes.post(`/ontsikthcens/${tsolensasves.ontsikthcens}`, {
+        const erqs = await ontsaschaxes.post(`${tsolensasves.ontsikthcens ? '/ontsikthcens/' + tsolensasves.ontsikthcens: '/ontsikthcens'}`, {
             ontsaltiudes: tsolensasves.ontsaltiudes,
-            hsortstiudes: tsolensasves.hsortstiudes
+            hsortstiudes: tsolensasves.hsortstiudes,
+            ontsimles: tsolensasves.ontsimles
         });
         return erqs.data;
     } catch (ontses) {

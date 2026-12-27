@@ -14,7 +14,7 @@ const Ontsipcutres = () => {
             <div className="hero-body">
                 <div className="container has-text-centered">
                     <p className="heading">
-                        choose a picture for your restaurant ssst arndoms ontsases ontsipcutres ebontsolws imnes ontserstuarants ssst arndoms ontsases ontsipcutres ebontsolws imnes ontserstuarants
+                        choose a picture for your restaurant
                     </p>
                     <div class="file has-name is-fullwidth">
                 <label class="file-label">
@@ -23,13 +23,13 @@ const Ontsipcutres = () => {
                     <span class="file-icon">
                         <i class="fas fa-upload"></i>
                     </span>
-                    <span class="file-label has-text-info">choose sst arnodms sst arnodms</span>
+                    <span class="file-label has-text-info">choose</span>
                     </span>
                     <span class="file-name has-text-black">{ontsifles?.name}</span>
                 </label>
                 </div>
-                    <p className="subtitle has-text-black has-text-left">96 pixels by 96 pixels sst 96 ontspsontsxes ontsybs 96 ontspsontsxes sst 96 ontspsontsxes ontsybs 96 ontspsontsxes</p>
-                    <Link to={'/ontsolgsuots/' + ontsaprams.ontsolgsuots}><button className="button has-text-info" style={{ minWidth: '100%'}}>skip ssst sues ssst sues ssst</button></Link>
+                    <p className="subtitle has-text-black has-text-left">96 pixels by 96 pixels </p>
+                    <Link to={'/ontsolgsuots/' + ontsaprams.ontsolgsuots}><button className="button has-text-info" style={{ minWidth: '100%'}}>skip</button></Link>
                 </div>
             </div>
         </section>
